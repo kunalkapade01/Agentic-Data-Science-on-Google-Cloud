@@ -1,6 +1,8 @@
 # A Day in the Life of an Agentic Data Scientist
 ### End-to-End Customer Churn & Revenue Modeling with the Gemini Data Science Agent on Google Cloud
 
+<img width="1376" height="768" alt="architecture_diagram" src="https://github.com/user-attachments/assets/96fdf4d8-12a9-4389-a372-176b3523640a" />
+
 This repository documents my hands-on completion of the **AuraRetail** lab from Part 1 of the Google Cloud Data & AI series, *"A Day in the Life of an Agentic Data Scientist: Building End-to-End Churn & Revenue Models with the Gemini Data Science Agent"*.
 
 The lab simulates a full workday for a data scientist at a fictional retailer, **AuraRetail**. Each stage uses a different engine (BigQuery Data Canvas, Python, BigQuery DataFrames, BigQuery ML and PySpark), all driven by the **Gemini Data Science Agent** inside BigQuery Studio.
